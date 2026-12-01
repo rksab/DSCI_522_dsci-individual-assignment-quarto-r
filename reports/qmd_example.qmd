@@ -12,6 +12,7 @@ bibliography: references.bib
 execute:
   echo: false
   message: false
+  warning: false
 editor: source
 ---
 

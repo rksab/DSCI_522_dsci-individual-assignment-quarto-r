@@ -5,6 +5,8 @@ for the individual assignment on Quarto reproducible reports
 in DSCI 522 (Data Science Workflows).
 The instructions are on the DSCI 522 course website.
 
+**Rendered report:** <https://rksab.github.io/DSCI_522_dsci-individual-assignment-quarto-r/>
+
 ### Dependencies
 
 - [Docker](https://www.docker.com/)
@@ -23,9 +25,9 @@ The image runs on Intel/AMD and ARM (Apple silicon) computers.
 
 1. From the root of this project, start the container:
 
-    ```bash
-    docker compose up
-    ```
+   ```bash
+   docker compose up
+   ```
 
 2. Open <http://localhost:8787> in your browser
    and log in with username `rstudio` and password `password`.
@@ -33,15 +35,15 @@ The image runs on Intel/AMD and ARM (Apple silicon) computers.
 3. To run the analysis,
    open a terminal in RStudio (**Tools** > **Terminal** > **New Terminal**) and run:
 
-    ```bash
-    Rscript scripts/generate_figures.R --input_dir="data/00030067-eng.csv" \
-        --out_dir="results"
+   ```bash
+   Rscript scripts/generate_figures.R --input_dir="data/00030067-eng.csv" \
+       --out_dir="results"
 
-    quarto render reports/qmd_example.qmd --to html
-    quarto render reports/qmd_example.qmd --to typst
-    ```
+   quarto render reports/qmd_example.qmd --to html
+   quarto render reports/qmd_example.qmd --to typst
+   ```
 
-    The second render makes the PDF (`reports/qmd_example.pdf`) with Typst.
+   The second render makes the PDF (`reports/qmd_example.pdf`) with Typst.
 
 #### Clean up
 
